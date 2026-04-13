@@ -1,0 +1,19 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if you ever add JS tooling)
+node_modules/
+
+# Python cache (if you use Python scripts)
+__pycache__/
+*.pyc
+
+# Backup files
+*~
